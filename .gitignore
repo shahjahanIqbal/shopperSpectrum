@@ -1,0 +1,67 @@
+# Virtual environments
+.shopper/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# ML / Data artifacts
+artifacts.pkl
+*.joblib
+*.h5
+*.pkl
+*.pickle
+
+# Generated datasets
+*.csv
+*.xlsx
+*.parquet
+*.feather
+
+# Generated plots and reports
+eda_*.png
+*.pdf
+reports/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
